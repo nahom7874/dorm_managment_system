@@ -1,7 +1,6 @@
 # Dorm Management System: Technical Project Documentation
 
-This document provides a comprehensive technical breakdown of the Dorm Management System. It is designed to assist in presentations and interviews, covering architecture, file structures, and Data Structures and Algorithms (DSA).
-
+This document provides a comprehensive technical breakdown of the Dorm Management System. 
 ---
 
 ## 1. Project Overview
