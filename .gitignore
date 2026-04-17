@@ -1,0 +1,6 @@
+build/
+data/
+*.user
+*.pro.user
+.DS_Store
+.gemini/

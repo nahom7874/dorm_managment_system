@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>LoginScreen.qml</file>
+        <file>DashboardScreen.qml</file>
+        <file>Sidebar.qml</file>
+        <file>StudentsScreen.qml</file>
+        <file>DormsScreen.qml</file>
+        <file>RoomsScreen.qml</file>
+        <file>AdminsScreen.qml</file>
+    </qresource>
+</RCC>
